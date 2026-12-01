@@ -5,8 +5,7 @@ class Device{
 	private int price;
 	
 	public void setBrand(String brand) {
-		this.brand=brand;
-		
+		this.brand=brand;	
 	}
 	public String getBrand() {
 		return brand;

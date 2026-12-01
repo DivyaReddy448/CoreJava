@@ -1,5 +1,6 @@
 package com.arrays;
 //Write java program for product of array except self element of array 
+
 //Eg: arr={1,2,3,4,5}
 //Output : {120,60,40,30,24}
 
@@ -18,9 +19,6 @@ public class ExceptSelfElement {
 				}
 				
 				product=product * a[j];
-				
-				
-				
 				
 				
 			}
